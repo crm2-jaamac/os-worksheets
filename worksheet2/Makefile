@@ -30,3 +30,7 @@ clean:
 	rm -f source/*.o drivers/*.o kernel.elf os.iso iso/boot/kernel.elf logQ.txt
 
 .PHONY: all run clean
+
+run-curses: os.iso
+	-timeout --foreground 20 qemu-system-i386 -display curses -boot d -cdrom os.iso -m 32
+	@stty sane

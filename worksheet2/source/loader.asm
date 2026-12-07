@@ -2,6 +2,7 @@ global loader
 extern sum_of_three
 extern factorial
 extern max_of_two
+extern kmain
 
 MAGIC_NUMBER      equ 0x1BADB002
 FLAGS             equ 0x0
@@ -40,6 +41,7 @@ loader:
     add  esp, 8
     mov  edi, eax
 
+    call kmain
     mov  eax, 0xCAFEBABE
 .loop:
     jmp .loop
