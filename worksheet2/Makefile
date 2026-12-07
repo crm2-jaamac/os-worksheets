@@ -32,5 +32,5 @@ clean:
 .PHONY: all run clean
 
 run-curses: os.iso
-	-timeout --foreground 60 qemu-system-i386 -display curses -boot d -cdrom os.iso -m 32
+	-timeout --foreground 120 qemu-system-i386 -display curses -boot d -cdrom os.iso -m 32
 	@stty sane
