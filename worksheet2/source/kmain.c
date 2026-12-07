@@ -22,7 +22,7 @@ int max_of_two(int a, int b)
 }
 
 /* kmain - tests the framebuffer driver */
-void kmain(void)
+void fb_demo(void)
 {
     unsigned char c;
 
